@@ -1,7 +1,7 @@
 # Hi there, I'm Rahul Thangaraj 👋
 
 <div align="center">
-  <a href="https://rahul-portfolio-coral.vercel.app/">
+  <a href="https://www.rahul-thangaraj.online/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Now-orange?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </div>
